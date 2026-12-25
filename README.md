@@ -1,8 +1,10 @@
 # Hydrological Isolation and Rapid Drawdown Control Aquatic Vegetation Expansion and Apparent Algal Blooms in Yangtze Floodplain Lakes
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25623096.svg)](https://doi.org/10.5281/zenodo.25623096)
+
 Analysis code and derived summary datasets accompanying the *Ecohydrology* manuscript:
 
-> **Zijie Deng, Yu Xia, Jiyang Yu, and Zhenyu Liao (2026).** *Hydrological Isolation and Rapid Drawdown Control Aquatic Vegetation Expansion and Apparent Algal Blooms in Yangtze Floodplain Lakes.*
+> **Zijie Deng, Yu Xia, Jiyang Yu, and Zhenyu Liao (2026).** *Hydrological Isolation and Rapid Drawdown Control Aquatic Vegetation Expansion and Apparent Algal Blooms in Yangtze Floodplain Lakes.* Archived release: [https://doi.org/10.5281/zenodo.25623096](https://doi.org/10.5281/zenodo.25623096).
 
 ## Overview
 
