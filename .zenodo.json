@@ -1,0 +1,35 @@
+{
+  "title": "Code and Derived Summary Datasets for: Hydrological Isolation and Rapid Drawdown Control Aquatic Vegetation Expansion and Apparent Algal Blooms in Yangtze Floodplain Lakes",
+  "description": "Analysis scripts and non-restricted derived summary tables accompanying the Ecohydrology manuscript on Poyang Lake, East Dongting Lake, and Lake Taihu (2017-2025). Includes Sentinel-1/2 physical partitioning routines, REML mixed-effects driver models (statsmodels), 144-site blind dual-rater agreement analysis, seasonal field limnology summaries, and cross-lake OLCI 620 nm diagnostics. Restricted third-party datasets from Chinese national data portals are not redistributed and are documented in data/README.md.",
+  "upload_type": "software",
+  "license": "MIT",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Deng, Zijie",
+      "affiliation": "Jiangxi Provincial Key Laboratory of Water Resources Allocation and Efficient Utilization, Jiangxi University of Water Resources and Electric Power, Nanchang 330099, China",
+      "orcid": "0009-0002-4824-9764"
+    },
+    {
+      "name": "Xia, Yu",
+      "affiliation": "Jiangxi Provincial Key Laboratory of Water Resources Allocation and Efficient Utilization, Jiangxi University of Water Resources and Electric Power, Nanchang 330099, China"
+    },
+    {
+      "name": "Yu, Jiyang",
+      "affiliation": "Jiangxi Provincial Key Laboratory of Water Resources Allocation and Efficient Utilization, Jiangxi University of Water Resources and Electric Power, Nanchang 330099, China"
+    },
+    {
+      "name": "Liao, Zhenyu",
+      "affiliation": "School of Geography and Environment, Jiangxi Normal University, Nanchang 330022, China"
+    }
+  ],
+  "keywords": [
+    "floodplain lake",
+    "hydrological connectivity",
+    "aquatic vegetation",
+    "cyanobacterial blooms",
+    "sediment light limitation",
+    "Poyang Lake",
+    "Ecohydrology"
+  ]
+}
