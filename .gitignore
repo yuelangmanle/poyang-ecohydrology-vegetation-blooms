@@ -1,0 +1,18 @@
+# Third-party raw data (never commit restricted datasets)
+data/raw/
+*.tif
+*.tiff
+*.xls
+*.xlsx
+*.rar
+*.zip
+*.nc
+
+# Python / environment caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.DS_Store
+*.egg-info/

@@ -1,0 +1,5 @@
+Year,Regime,S2_Date,Sync_dt_d,Water_0m_km2,InW_FAI_0m_km2,Emerg_0m_km2,Marsh_Share_pct,Class2_0m_km2,Class2_60m_km2,Class2_Ret60_pct,Class3_0m_km2,Class3_60m_km2,Class3_Drop60_pct,Async_dt_d,Async_Marsh_Share_pct
+2020,Dongting_2020_Flood,2020-08-05,1,831.05,3.12,2.54,81.5,0.45,0.04,9.2,0.13,0.01,-91.5,-11,71.2
+2022,Dongting_2022_Drought,2022-09-29,1,132.18,5.44,1.55,28.5,3.06,0.73,23.9,0.83,0.42,-49.4,-11,25.8
+2023,Dongting_2023_Autumn,2023-10-24,2,334.54,14.76,2.66,18.0,6.35,1.56,24.6,5.75,2.87,-50.1,-10,12.0
+2024,Dongting_2024_Autumn,2024-10-23,2,280.21,79.48,30.06,37.8,47.99,35.79,74.6,1.43,0.14,-90.2,-10,56.2

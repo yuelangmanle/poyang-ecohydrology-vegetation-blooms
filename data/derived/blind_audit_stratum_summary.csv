@@ -1,0 +1,12 @@
+GroupType,Name,N,Consensus_N,Agree_4cls_pct,Both_Edge_pct,Any_Edge_pct,Cons_C0_Water,Cons_C1_Emerg,Cons_C2_Float,Cons_C3_Bloom,Rule_4cls_OA_on_Cons_pct,Rule_2cls_OA_on_Cons_pct
+Stratum,S1_OpenWater_Offshore,30,29,96.7,23.3,33.3,28,1,0,0,96.6,96.6
+Stratum,S2_Flooded_Emergent,30,30,100.0,80.0,86.7,1,29,0,0,96.7,96.7
+Stratum,S3_Class2_FloatVeg,28,13,46.4,85.7,92.9,4,9,0,0,0.0,69.2
+Stratum,S4_Class3_Nearshore_lt60m,28,15,53.6,82.1,96.4,1,13,1,0,0.0,93.3
+Stratum,S5_Class3_Offshore_or_Boundary,28,14,50.0,57.1,89.3,9,2,1,2,14.3,35.7
+Zone_6,S1_NorthChannel,30,21,70.0,63.3,73.3,8,12,0,1,57.1,90.5
+Zone_6,S2_CentralMainLake,27,19,70.4,55.6,74.1,8,10,1,0,52.6,84.2
+Zone_6,S3_WuchengWest,12,10,83.3,66.7,66.7,4,5,1,0,60.0,90.0
+Zone_6,S4_NanjishanTail,30,19,63.3,73.3,93.3,9,10,0,0,57.9,78.9
+Zone_6,S5_SouthEastBay,33,23,69.7,69.7,81.8,9,13,0,1,60.9,82.6
+Zone_6,S6_JunshanSouth,12,9,75.0,58.3,75.0,5,4,0,0,66.7,77.8
