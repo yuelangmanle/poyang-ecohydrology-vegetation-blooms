@@ -74,12 +74,13 @@ python3 scripts/06_cross_lake_dongting_taihu_olci.py
 ## Data Attribution and Acknowledgements
 
 - **National Ecosystem Science Data Center (NESDC)**: *"Dataset is provided by National Ecosystem Science Data Center, National Science & Technology Infrastructure of China (http://www.nesdc.org.cn)."*
-  - CERN Poyang Lake quarterly water-environment monitoring (2013–2018; 2014–2018 analyzed): Liu, H., Zhang, Q., Niu, Y., & Xu, L. (`https://doi.org/10.11922/sciencedb.876`)
-  - Poyang Lake high-water eutrophication indicators (2021–2022): Jiang, M., Yang, H., Liu, H., & Xu, L. (`https://doi.org/10.57760/sciencedb.07991`)
-  - Poyang Lake Sentinel-2 total suspended matter inversions (2021–2022): Xu, J., Key Laboratory of Poyang Lake Wetland and Watershed Research, Ministry of Education
-  - Poyang Lake spring and autumn wetland grass biomass (2022): Zhang, L., Key Laboratory of Poyang Lake Wetland and Watershed Research, Ministry of Education
-- **Lake-Watershed Science SubCenter**: *Acknowledgement for the data support from "Lake-Watershed Science SubCenter, National Earth System Science Data Sharing Infrastructure, National Science & Technology Infrastructure of China (http://lake.geodata.cn)".*
-  - Poyang Lake water quality survey dataset (2022) and all-weather daily water-area archive (2014–2023)
+  - CERN Poyang Lake quarterly water-environment monitoring (2013–2018; 2014–2018 analyzed): Liu, H., Zhang, Q., Niu, Y., & Xu, L. (2020), `https://doi.org/10.11922/sciencedb.876` (data paper: `https://doi.org/10.11922/csdata.2019.0062.zh`)
+  - Poyang Lake high-water eutrophication indicators (2021–2022): Jiang, M., Yang, H., Liu, H., & Xu, L. (2024), `https://doi.org/10.57760/sciencedb.07991` (data paper: `https://doi.org/10.11922/11-6035.csd.2023.0075.zh`)
+  - Poyang Lake Sentinel-2 total suspended matter inversions (2021–2022): Xu, J. (2025), `https://doi.org/10.12199/nesdc.pyl.00005`
+  - Poyang Lake spring and autumn wetland grass biomass (2022): Zhang, L. (2025), `https://doi.org/10.12199/nesdc.pyl.00001`
+- **Lake-Watershed Science Data Center**: *Acknowledgement for the data support from "Lake-Watershed Science Data Center, National Earth System Science Data Center, National Science & Technology Infrastructure of China (http://lake.geodata.cn)".*
+  - Poyang Lake water quality survey dataset (2022): Cai, Y. (2024), `https://doi.org/10.12041/geodata.98459839847098.ver1.db`
+  - Poyang Lake all-weather daily water-area archive (2014–2023): Li, X., Xie, T., & Ma, R. (2025), `https://doi.org/10.11971/lim.2024.130.db.lwdc` (data paper: `https://doi.org/10.18307/2025.0247`)
 - **Copernicus & ERA5**: Sentinel-1, Sentinel-2, and Sentinel-3 OLCI archives via ESA / Microsoft Planetary Computer; ERA5 reanalysis via the Copernicus Climate Data Store.
 
 ## License
